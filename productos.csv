@@ -1,0 +1,9 @@
+ID,Producto,Categoria,Precio,Stock,Ventas Totales
+1,Laptop Lenovo,Electronica,15000,5,120
+2,Guitarra Electrica,Musica,3500,2,15
+3,Monitor,Electronica,3000,12,45
+4,Teclado Mecanico,Electronica,1200,0,80
+5,Pedal Mooer,Musica,1800,8,22
+6,Auriculares Soundcore,Electronica,550,15,50
+7,Paquete de Marcadores,Papeleria,75,0,200
+8,Cuadernos,Papeleria,25,23,68
